@@ -204,11 +204,13 @@
   <!-- ================= LEFT COLUMN: HERO COPY ================= -->
   <g>
     <!-- Status Pill -->
-    <g class="hr_fadeUp1" transform="translate(42, 36)">
+    <g transform="translate(42, 36)">
+      <g class="hr_fadeUp1">
       <rect x="0" y="0" width="268" height="32" rx="16" fill="#22d3ee" fill-opacity="0.08" stroke="url(#hr_pillBorder)" stroke-width="1"/>
       <circle cx="18" cy="16" r="4" fill="#22d3ee" fill-opacity="0.35" class="hr_sonar"/>
       <circle cx="18" cy="16" r="3.8" fill="#22d3ee" filter="url(#hr_glow)" class="hr_pulseDot"/>
       <text x="32" y="20.5" fill="#e2e8f0" font-size="12" font-weight="600" letter-spacing="0.2" class="hr_mono">Open to Collabs &amp; SaaS Builds</text>
+      </g>
     </g>
 
     <!-- Typed 'Hi there, I'm' -->
@@ -259,7 +261,8 @@
     <line x1="42" y1="316" x2="508" y2="316" stroke="url(#hr_divider)" stroke-width="1"/>
 
     <!-- Meta Row with Crisp Vector Icons -->
-    <g class="hr_fadeUp3" transform="translate(42, 336)">
+    <g transform="translate(42, 336)">
+      <g class="hr_fadeUp3">
       <!-- Khandwa, India -->
       <g transform="translate(0, 0)">
         <rect x="0" y="0" width="150" height="36" rx="10" fill="url(#hr_glassFill)" stroke="url(#hr_glassBorder)" stroke-width="1"/>
@@ -292,6 +295,7 @@
           <path d="M8 10v3M5.5 14h5"/>
         </g>
         <text x="34" y="22.5" fill="#e2e8f0" font-size="12.5" font-weight="600">SIH Winner</text>
+      </g>
       </g>
     </g>
   </g>

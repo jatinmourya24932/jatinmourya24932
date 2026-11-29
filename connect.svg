@@ -161,7 +161,8 @@
     <text x="428" y="61" fill="#f8fafc" font-size="21" font-weight="700" letter-spacing="-0.3">Let's Build Something Real</text>
 
     
-      <g class="cn_cardIn1" transform="translate(428, 84)">
+      <g transform="translate(428, 84)">
+      <g class="cn_cardIn1">
         <rect x="0" y="0" width="444" height="59" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <!-- Sequential aurora highlight border -->
         <rect x="0" y="0" width="444" height="59" rx="13" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.65">
@@ -191,8 +192,10 @@
           </g>
         </g>
       </g>
+      </g>
     
-      <g class="cn_cardIn2" transform="translate(428, 155)">
+      <g transform="translate(428, 155)">
+      <g class="cn_cardIn2">
         <rect x="0" y="0" width="444" height="59" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <!-- Sequential aurora highlight border -->
         <rect x="0" y="0" width="444" height="59" rx="13" fill="none" stroke="#a78bfa" stroke-width="1.2" stroke-opacity="0.14">
@@ -218,8 +221,10 @@
           </g>
         </g>
       </g>
+      </g>
     
-      <g class="cn_cardIn3" transform="translate(428, 226)">
+      <g transform="translate(428, 226)">
+      <g class="cn_cardIn3">
         <rect x="0" y="0" width="444" height="59" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <!-- Sequential aurora highlight border -->
         <rect x="0" y="0" width="444" height="59" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.14">
@@ -245,8 +250,10 @@
           </g>
         </g>
       </g>
+      </g>
     
-      <g class="cn_cardIn4" transform="translate(428, 297)">
+      <g transform="translate(428, 297)">
+      <g class="cn_cardIn4">
         <rect x="0" y="0" width="444" height="59" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <!-- Sequential aurora highlight border -->
         <rect x="0" y="0" width="444" height="59" rx="13" fill="none" stroke="#f472b6" stroke-width="1.2" stroke-opacity="0.14">
@@ -271,6 +278,7 @@
             <animateTransform attributeName="transform" type="translate" values="0,0;0,0;5,0;0,0;0,0" keyTimes="0;0.75;0.87;0.99;1" dur="6.4s" begin="0s" repeatCount="indefinite"/>
           </g>
         </g>
+      </g>
       </g>
     
   </g>
