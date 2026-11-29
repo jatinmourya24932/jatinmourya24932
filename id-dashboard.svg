@@ -439,9 +439,9 @@
         <g>
           <text x="354" y="325" fill="#e2e8f0" font-size="12" font-weight="600">Persona English</text>
           <!-- Track -->
-          <rect x="486" y="313" width="310" height="16" rx="5" fill="#ffffff" fill-opacity="0.05"/>
+          <rect x="486" y="210" width="310" height="16" rx="5" fill="#ffffff" fill-opacity="0.05"/>
           <!-- Single-hue cyan bar -->
-          <rect x="486" y="210" width="245" height="16" rx="5" fill="#0e7490" fill-opacity="1.2" class="id_bar4"/>
+          <rect x="486" y="313" width="245" height="16" rx="5" fill="#0e7490" fill-opacity="1.2" class="id_bar4"/>
           <!-- Right value -->
           <text x="860" y="329" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="end" class="id_mono">100%</text>
         </g>
