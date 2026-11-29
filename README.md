@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com">
-    <img src="./stack.svg?v=6" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
+    <img src="./stack.svg?v=7" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
   </a>
 </p>
 
