@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://campusinit.com">
+  <a href="https://nonentity.campusinit.com">
     <img src="./hero.svg?v=5" width="100%" alt="Jatin Mourya — Co-Founder &amp; Product Lead at Nonentity" />
   </a>
 </p>
