@@ -1,17 +1,25 @@
 <p align="center">
-  <img src="./hero.svg?v=1" width="100%" alt="Jatin Mourya — Co-Founder &amp; Product Lead at Nonentity" />
+  <a href="https://campusinit.com">
+    <img src="./hero.svg?v=3" width="100%" alt="Jatin Mourya — Co-Founder &amp; Product Lead at Nonentity" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./about-life.svg?v=1" width="100%" alt="Systems Jatin Architects &amp; Off-Screen Life" />
+  <a href="https://campusinit.com">
+    <img src="./about-life.svg?v=3" width="100%" alt="Systems Jatin Architects &amp; Off-Screen Life" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./stack.svg?v=1" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
+  <a href="https://github.com">
+    <img src="./stack.svg?v=3" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./id-dashboard.svg?v=1" width="100%" alt="Founder ID Badge &amp; Live Telemetry Dashboard" />
+  <a href="https://github.com">
+    <img src="./id-dashboard.svg?v=3" width="100%" alt="Founder ID Badge &amp; Live Telemetry Dashboard" />
+  </a>
 </p>
 
 ---
@@ -30,13 +38,15 @@
 ### 3D Contribution City (Night View)
 
 <p align="center">
-  <picture>
+  <a href="https://github.com/jatinmourya24932">
     <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Jatin Mourya — 3D Night-View Contribution City (auto-generated daily via GitHub Actions)" />
-  </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="./connect.svg?v=1" width="100%" alt="Connect with Jatin Mourya" />
+  <a href="https://linkedin.com">
+    <img src="./connect.svg?v=3" width="100%" alt="Connect with Jatin Mourya" />
+  </a>
 </p>
 
 <p align="center">

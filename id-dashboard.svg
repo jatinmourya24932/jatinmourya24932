@@ -168,10 +168,10 @@
     .id_roll20 { animation: id_countUp20 1.5s cubic-bezier(0.22,1,0.36,1) 0.35s both; }
 
     /* Bar chart entrance grow-in (fill-mode: both) */
-    .id_bar1 { transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.25s both; }
-    .id_bar2 { transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.38s both; }
-    .id_bar3 { transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.51s both; }
-    .id_bar4 { transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.64s both; }
+    .id_bar1 { transform-box: view-box; transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.25s both; }
+    .id_bar2 { transform-box: view-box; transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.38s both; }
+    .id_bar3 { transform-box: view-box; transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.51s both; }
+    .id_bar4 { transform-box: view-box; transform-origin: 486px 0px; animation: id_barGrow 0.9s cubic-bezier(0.22,1,0.36,1) 0.64s both; }
 
     .id_livePulse { animation: id_pulse 2s ease-in-out infinite; }
 
