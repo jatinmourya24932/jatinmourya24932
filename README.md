@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com">
+  <a href="https://github.com/jatinmourya24932">
     <img src="./id-dashboard.svg?v=5" width="100%" alt="Founder ID Badge &amp; Live Telemetry Dashboard" />
   </a>
 </p>
@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com">
+  <a href="https://linkedin.com/in/jatinmourya24932">
     <img src="./connect.svg?v=5" width="100%" alt="Connect with Jatin Mourya" />
   </a>
 </p>
