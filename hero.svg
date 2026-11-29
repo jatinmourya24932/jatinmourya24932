@@ -155,8 +155,8 @@
     .hr_recBlink { animation: hr_recPulse 1.1s ease-in-out infinite; }
 
     @keyframes hr_fadeUp {
-      from { opacity: 0; transform: translateY(12px); }
-      to { opacity: 1; transform: translateY(0); }
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
     @keyframes hr_riseIn {
       from { opacity: 0; transform: translateY(58px); }

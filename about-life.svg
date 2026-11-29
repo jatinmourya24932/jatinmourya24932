@@ -72,7 +72,7 @@
 
     <clipPath id="al_clipL"><rect x="0.5" y="0.5" width="439" height="459" rx="20"/></clipPath>
     <clipPath id="al_clipR"><rect x="460.5" y="0.5" width="439" height="459" rx="20"/></clipPath>
-    <clipPath id="al_browserClip"><rect x="22" y="72" width="396" height="156" rx="12"/></clipPath>
+    <clipPath id="al_browserClip"><rect x="28" y="72" width="384" height="170" rx="12"/></clipPath>
     <clipPath id="al_carouselClip"><rect x="482" y="72" width="396" height="218" rx="14"/></clipPath>
 
     <filter id="al_glow" x="-30%" y="-30%" width="160%" height="160%">
@@ -117,14 +117,15 @@
     text { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif; }
     .al_mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
     .al_cursor { animation: al_blink 1s step-end infinite; }
-    .al_row1 { animation: al_fadeIn 0.6s cubic-bezier(0.22,1,0.36,1) 0.1s both; }
-    .al_row2 { animation: al_fadeIn 0.6s cubic-bezier(0.22,1,0.36,1) 0.22s both; }
-    .al_row3 { animation: al_fadeIn 0.6s cubic-bezier(0.22,1,0.36,1) 0.34s both; }
+    /* Opacity-only fade-in: NEVER uses CSS transform so SVG coordinates stay locked */
+    .al_row1 { animation: al_fadeOnly 0.6s ease-out 0.08s both; }
+    .al_row2 { animation: al_fadeOnly 0.6s ease-out 0.2s both; }
+    .al_row3 { animation: al_fadeOnly 0.6s ease-out 0.32s both; }
     .al_dashFlow { stroke-dasharray: 5 5; animation: al_dash 1.8s linear infinite; }
     .al_pulse { animation: al_softPulse 2.4s ease-in-out infinite; }
 
     @keyframes al_blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
-    @keyframes al_fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes al_fadeOnly { from { opacity: 0; } to { opacity: 1; } }
     @keyframes al_dash { to { stroke-dashoffset: -20; } }
     @keyframes al_softPulse { 0%,100% { opacity: 0.95; } 50% { opacity: 0.45; } }
   </style>
@@ -140,132 +141,120 @@
     <rect x="0.75" y="0.75" width="438.5" height="458.5" rx="19.5" fill="none" stroke="url(#al_borderL)" stroke-width="1.2"/>
 
     <!-- Card Header -->
-    <text x="24" y="34" fill="#22d3ee" font-size="10.5" font-weight="600" letter-spacing="1.4" class="al_mono">// PRODUCT_ENGINEERING</text>
-    <text x="24" y="57" fill="#f8fafc" font-size="19" font-weight="700" letter-spacing="-0.3">Systems I Architect</text>
+    <text x="28" y="34" fill="#22d3ee" font-size="10.5" font-weight="600" letter-spacing="1.4" class="al_mono">// PRODUCT_ENGINEERING</text>
+    <text x="28" y="57" fill="#f8fafc" font-size="19" font-weight="700" letter-spacing="-0.3">Systems I Architect</text>
 
     <!-- Fake Browser Window (nonentity.campusinit.com) -->
     <g clip-path="url(#al_browserClip)">
-      <rect x="22" y="72" width="396" height="156" fill="#0b0d17"/>
+      <rect x="28" y="72" width="384" height="170" fill="#0b0d17"/>
       <!-- Top Chrome Bar -->
-      <rect x="22" y="72" width="396" height="30" fill="#131627"/>
-      <line x1="22" y1="102" x2="418" y2="102" stroke="#ffffff" stroke-opacity="0.08"/>
+      <rect x="28" y="72" width="384" height="30" fill="#131627"/>
+      <line x1="28" y1="102" x2="412" y2="102" stroke="#ffffff" stroke-opacity="0.08"/>
       <!-- Traffic Dots -->
-      <circle cx="38" cy="87" r="4" fill="#f472b6" opacity="0.85"/>
-      <circle cx="52" cy="87" r="4" fill="#fbbf24" opacity="0.85"/>
-      <circle cx="66" cy="87" r="4" fill="#22d3ee" opacity="0.85"/>
+      <circle cx="44" cy="87" r="4" fill="#f472b6" opacity="0.85"/>
+      <circle cx="58" cy="87" r="4" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="72" cy="87" r="4" fill="#22d3ee" opacity="0.85"/>
       <!-- URL Bar -->
-      <rect x="84" y="78" width="266" height="18" rx="6" fill="#0b0d17" stroke="#ffffff" stroke-opacity="0.1"/>
-      <!-- Lock icon -->
-      <rect x="93" y="85.5" width="6.5" height="5" rx="1" fill="#22d3ee"/>
-      <path d="M94.5 85.5v-1.4a1.8 1.8 0 0 1 3.5 0v1.4" fill="none" stroke="#22d3ee" stroke-width="1.1"/>
-      <text x="106" y="90.5" fill="#cbd5e1" font-size="10" font-weight="400" class="al_mono">nonentity.campusinit.com</text>
-      <!-- Blinking cursor inside URL bar -->
-      <rect x="253" y="81.5" width="1.8" height="11" rx="0.6" fill="#22d3ee" class="al_cursor"/>
+      <rect x="88" y="78" width="256" height="18" rx="6" fill="#0b0d17" stroke="#ffffff" stroke-opacity="0.1"/>
+      <rect x="97" y="85.5" width="6.5" height="5" rx="1" fill="#22d3ee"/>
+      <path d="M98.5 85.5v-1.4a1.8 1.8 0 0 1 3.5 0v1.4" fill="none" stroke="#22d3ee" stroke-width="1.1"/>
+      <text x="110" y="90.5" fill="#cbd5e1" font-size="10" font-weight="400" class="al_mono">nonentity.campusinit.com</text>
+      <rect x="257" y="81.5" width="1.8" height="11" rx="0.6" fill="#22d3ee" class="al_cursor"/>
       <!-- Status badge -->
-      <rect x="358" y="79" width="48" height="16" rx="5" fill="#22d3ee" fill-opacity="0.14"/>
-      <text x="382" y="90" fill="#22d3ee" font-size="8.5" font-weight="600" text-anchor="middle" class="al_mono">200 OK</text>
+      <rect x="352" y="79" width="48" height="16" rx="5" fill="#22d3ee" fill-opacity="0.14"/>
+      <text x="376" y="90" fill="#22d3ee" font-size="8.5" font-weight="600" text-anchor="middle" class="al_mono">200 OK</text>
 
-      <!-- Browser Viewport: SaaS + Spring AI Agent Flow Illustration -->
       <!-- Subtle grid lines -->
       <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
-        <line x1="22" y1="134" x2="418" y2="134"/>
-        <line x1="22" y1="166" x2="418" y2="166"/>
-        <line x1="22" y1="198" x2="418" y2="198"/>
+        <line x1="28" y1="138" x2="412" y2="138"/>
+        <line x1="28" y1="174" x2="412" y2="174"/>
+        <line x1="28" y1="210" x2="412" y2="210"/>
       </g>
 
       <!-- Mini Sidebar -->
-      <rect x="32" y="112" width="54" height="106" rx="7" fill="#131626" stroke="#ffffff" stroke-opacity="0.07"/>
-      <rect x="40" y="122" width="26" height="4" rx="2" fill="#22d3ee" opacity="0.8"/>
-      <rect x="40" y="134" width="38" height="4" rx="2" fill="#ffffff" opacity="0.18"/>
-      <rect x="40" y="146" width="32" height="4" rx="2" fill="#ffffff" opacity="0.14"/>
-      <rect x="40" y="158" width="36" height="4" rx="2" fill="#a78bfa" opacity="0.45"/>
-      <rect x="40" y="170" width="28" height="4" rx="2" fill="#ffffff" opacity="0.14"/>
-      <rect x="40" y="196" width="38" height="12" rx="4" fill="#22d3ee" fill-opacity="0.14"/>
-      <circle cx="48" cy="202" r="2.2" fill="#22d3ee" class="al_pulse"/>
-      <rect x="54" y="200.5" width="18" height="3" rx="1.5" fill="#cbd5e1" opacity="0.6"/>
+      <rect x="38" y="112" width="52" height="118" rx="7" fill="#131626" stroke="#ffffff" stroke-opacity="0.07"/>
+      <rect x="46" y="123" width="24" height="4" rx="2" fill="#22d3ee" opacity="0.8"/>
+      <rect x="46" y="136" width="36" height="4" rx="2" fill="#ffffff" opacity="0.18"/>
+      <rect x="46" y="149" width="30" height="4" rx="2" fill="#ffffff" opacity="0.14"/>
+      <rect x="46" y="162" width="34" height="4" rx="2" fill="#a78bfa" opacity="0.45"/>
+      <rect x="46" y="175" width="26" height="4" rx="2" fill="#ffffff" opacity="0.14"/>
+      <rect x="46" y="208" width="36" height="12" rx="4" fill="#22d3ee" fill-opacity="0.14"/>
+      <circle cx="54" cy="214" r="2.2" fill="#22d3ee" class="al_pulse"/>
+      <rect x="60" y="212.5" width="16" height="3" rx="1.5" fill="#cbd5e1" opacity="0.6"/>
 
-      <!-- Main Architecture Canvas inside browser -->
       <!-- Flow connectors -->
-      <path id="al_pipe1" d="M 164 142 C 184 142, 184 142, 206 142" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-opacity="0.55" class="al_dashFlow"/>
-      <path id="al_pipe2" d="M 294 142 C 314 142, 314 142, 336 142" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-opacity="0.55" class="al_dashFlow"/>
+      <path id="al_pipe1" d="M 166 146 L 206 146" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-opacity="0.55" class="al_dashFlow"/>
+      <path id="al_pipe2" d="M 292 146 L 332 146" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-opacity="0.55" class="al_dashFlow"/>
 
       <!-- Animated data packets along pipes -->
       <circle r="3" fill="#22d3ee" filter="url(#al_glow)">
-        <animateMotion dur="2s" begin="0s" repeatCount="indefinite" path="M 164 142 L 206 142"/>
+        <animateMotion dur="2s" begin="0s" repeatCount="indefinite" path="M 166 146 L 206 146"/>
       </circle>
       <circle r="3" fill="#f472b6" filter="url(#al_glow)">
-        <animateMotion dur="2s" begin="0s" repeatCount="indefinite" keyPoints="0.4;1;0;0.4" keyTimes="0;0.6;0.601;1" calcMode="linear" path="M 294 142 L 336 142"/>
+        <animateMotion dur="2s" begin="0s" repeatCount="indefinite" keyPoints="0.4;1;0;0.4" keyTimes="0;0.6;0.601;1" calcMode="linear" path="M 292 146 L 332 146"/>
       </circle>
 
-      <!-- Node 1: WhatsApp / Client -->
-      <rect x="98" y="118" width="66" height="48" rx="8" fill="#14192b" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="131" y="138" fill="#22d3ee" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">CLIENT</text>
-      <text x="131" y="153" fill="#94a3b8" font-size="8.5" text-anchor="middle">ERP / API</text>
+      <!-- Node 1: Client -->
+      <rect x="102" y="122" width="64" height="48" rx="8" fill="#14192b" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="134" y="142" fill="#22d3ee" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">CLIENT</text>
+      <text x="134" y="157" fill="#94a3b8" font-size="8.5" text-anchor="middle">ERP / API</text>
 
       <!-- Node 2: Spring AI Core -->
-      <rect x="206" y="114" width="88" height="56" rx="9" fill="#1a1732" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.2"/>
-      <text x="250" y="136" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle">Spring AI</text>
-      <text x="250" y="150" fill="#a78bfa" font-size="8.5" font-weight="600" text-anchor="middle" class="al_mono">RAG · AGENTS</text>
-      <rect x="220" y="157" width="60" height="3" rx="1.5" fill="url(#al_aurora)"/>
+      <rect x="206" y="118" width="86" height="56" rx="9" fill="#1a1732" stroke="#a78bfa" stroke-opacity="0.75" stroke-width="1.2"/>
+      <text x="249" y="140" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle">Spring AI</text>
+      <text x="249" y="154" fill="#a78bfa" font-size="8.5" font-weight="600" text-anchor="middle" class="al_mono">RAG · AGENTS</text>
+      <rect x="220" y="161" width="58" height="3" rx="1.5" fill="url(#al_aurora)"/>
 
-      <!-- Node 3: PostgreSQL / Cloud -->
-      <rect x="336" y="118" width="72" height="48" rx="8" fill="#1b142a" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="372" y="138" fill="#f472b6" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">DEPLOY</text>
-      <text x="372" y="153" fill="#94a3b8" font-size="8.5" text-anchor="middle">PG · AWS</text>
+      <!-- Node 3: Deploy -->
+      <rect x="332" y="122" width="70" height="48" rx="8" fill="#1b142a" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="367" y="142" fill="#f472b6" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">DEPLOY</text>
+      <text x="367" y="157" fill="#94a3b8" font-size="8.5" text-anchor="middle">PG · AWS</text>
 
       <!-- Bottom live telemetry strip inside browser -->
-      <rect x="98" y="180" width="310" height="38" rx="8" fill="#121524" stroke="#ffffff" stroke-opacity="0.07"/>
-      <text x="110" y="196" fill="#94a3b8" font-size="8.5" font-weight="600" class="al_mono">LATENCY 14ms</text>
-      <text x="110" y="210" fill="#22d3ee" font-size="9" font-weight="600" class="al_mono">MULTI-TENANT · ACTIVE</text>
-      <!-- Mini sparkline -->
-      <polyline points="258,208 272,202 284,205 298,194 312,199 326,189 342,195 358,187 374,191 394,185" fill="none" stroke="url(#al_aurora)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="394" cy="185" r="3" fill="#f472b6" class="al_pulse"/>
+      <rect x="102" y="188" width="300" height="42" rx="8" fill="#121524" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="114" y="205" fill="#94a3b8" font-size="8.5" font-weight="600" class="al_mono">LATENCY 14ms</text>
+      <text x="114" y="220" fill="#22d3ee" font-size="9" font-weight="600" class="al_mono">MULTI-TENANT · ACTIVE</text>
+      <polyline points="256,218 270,212 282,215 296,204 310,209 324,199 340,205 356,197 372,201 390,195" fill="none" stroke="url(#al_aurora)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="390" cy="195" r="3" fill="#f472b6" class="al_pulse"/>
     </g>
-    <rect x="22" y="72" width="396" height="156" rx="12" fill="none" stroke="url(#al_glassBorder)" stroke-width="1"/>
+    <rect x="28" y="72" width="384" height="170" rx="12" fill="none" stroke="url(#al_glassBorder)" stroke-width="1"/>
 
-    <!-- Three Capability Rows -->
-    <!-- Row 1: SaaS Product Engineering -->
-    <g transform="translate(22, 244)">
+    <!-- Three Capability Rows — Positioned cleanly below browser at translate(28, 265), explicit y=0, 56, 112 -->
+    <g transform="translate(28, 265)">
+      <!-- Row 1: SaaS Product Engineering (y=0) -->
       <g class="al_row1">
-      <rect x="0" y="0" width="396" height="60" rx="12" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
-      <rect x="11" y="11" width="38" height="38" rx="10" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.38"/>
-      <!-- Layers icon -->
-      <g transform="translate(21, 21)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="9,2 17,6 9,10 1,6"/>
-        <polyline points="1,10.5 9,14.5 17,10.5"/>
-        <polyline points="1,14 9,18 17,14"/>
+        <rect x="0" y="0" width="384" height="48" rx="11" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
+        <rect x="8" y="7" width="34" height="34" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.38"/>
+        <g transform="translate(16, 15)" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="9,2 17,6 9,10 1,6"/>
+          <polyline points="1,10.5 9,14.5 17,10.5"/>
+          <polyline points="1,14 9,18 17,14"/>
+        </g>
+        <text x="54" y="21" fill="#f8fafc" font-size="13.5" font-weight="700">SaaS Product Engineering</text>
+        <text x="54" y="37" fill="#94a3b8" font-size="10.8">Multi-tenant ERPs, clean APIs &amp; zero-to-one launches</text>
       </g>
-      <text x="62" y="27" fill="#f8fafc" font-size="14" font-weight="700">SaaS Product Engineering</text>
-      <text x="62" y="45" fill="#94a3b8" font-size="11.5">Multi-tenant ERPs, clean APIs &amp; zero-to-one launches</text>
-      </g>
-    </g>
 
-    <!-- Row 2: AI Systems & Spring AI Agents -->
-    <g transform="translate(22, 314)">
+      <!-- Row 2: AI Systems & Spring AI Agents (y=56) -->
       <g class="al_row2">
-      <rect x="0" y="0" width="396" height="60" rx="12" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
-      <rect x="11" y="11" width="38" height="38" rx="10" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/>
-      <!-- Spark / AI nodes icon -->
-      <g transform="translate(21, 21)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 1.5l1.8 5.2L16 8.5l-5.2 1.8L9 15.5l-1.8-5.2L2 8.5l5.2-1.8z"/>
-        <circle cx="15" cy="15" r="1.5" fill="#a78bfa" stroke="none"/>
+        <rect x="0" y="56" width="384" height="48" rx="11" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
+        <rect x="8" y="63" width="34" height="34" rx="9" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/>
+        <g transform="translate(16, 71)" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 1.5l1.8 5.2L16 8.5l-5.2 1.8L9 15.5l-1.8-5.2L2 8.5l5.2-1.8z"/>
+          <circle cx="15" cy="15" r="1.5" fill="#a78bfa" stroke="none"/>
+        </g>
+        <text x="54" y="77" fill="#f8fafc" font-size="13.5" font-weight="700">AI Systems &amp; Spring AI Agents</text>
+        <text x="54" y="93" fill="#94a3b8" font-size="10.8">Text-to-SQL, multimodal VLMs, LangChain &amp; Gemini</text>
       </g>
-      <text x="62" y="27" fill="#f8fafc" font-size="14" font-weight="700">AI Systems &amp; Spring AI Agents</text>
-      <text x="62" y="45" fill="#94a3b8" font-size="11.5">Text-to-SQL, multimodal VLMs, LangChain &amp; Gemini</text>
-      </g>
-    </g>
 
-    <!-- Row 3: Workflow Automation -->
-    <g transform="translate(22, 384)">
+      <!-- Row 3: Workflow Automation (y=112) -->
       <g class="al_row3">
-      <rect x="0" y="0" width="396" height="60" rx="12" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
-      <rect x="11" y="11" width="38" height="38" rx="10" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.4"/>
-      <!-- Bolt / Automation icon -->
-      <g transform="translate(21, 21)" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="10,1.5 3,10.5 9,10.5 8,17.5 15,8.5 9,8.5"/>
-      </g>
-      <text x="62" y="27" fill="#f8fafc" font-size="14" font-weight="700">Workflow Automation</text>
-      <text x="62" y="45" fill="#94a3b8" font-size="11.5">WhatsApp-first operations, webhooks &amp; cloud CI/CD</text>
+        <rect x="0" y="112" width="384" height="48" rx="11" fill="url(#al_glassFill)" stroke="url(#al_glassBorder)" stroke-width="1"/>
+        <rect x="8" y="119" width="34" height="34" rx="9" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.4"/>
+        <g transform="translate(16, 127)" fill="none" stroke="#f472b6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="10,1.5 3,10.5 9,10.5 8,17.5 15,8.5 9,8.5"/>
+        </g>
+        <text x="54" y="133" fill="#f8fafc" font-size="13.5" font-weight="700">Workflow Automation</text>
+        <text x="54" y="149" fill="#94a3b8" font-size="10.8">WhatsApp-first operations, webhooks &amp; cloud CI/CD</text>
       </g>
     </g>
   </g>
@@ -289,23 +278,18 @@
       <!-- SLIDE 1: Competitive Gaming (0s - 4s) -->
       <g opacity="1">
         <rect x="482" y="72" width="396" height="218" fill="url(#al_slide1Bg)"/>
-        <!-- Tactical esports radar + controller vector scene -->
         <g transform="translate(680, 172)">
           <circle r="76" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-dasharray="4 4"/>
           <circle r="50" fill="none" stroke="#22d3ee" stroke-opacity="0.24"/>
           <circle r="24" fill="none" stroke="#a78bfa" stroke-opacity="0.32"/>
           <line x1="-88" y1="0" x2="88" y2="0" stroke="#22d3ee" stroke-opacity="0.16"/>
           <line x1="0" y1="-82" x2="0" y2="82" stroke="#22d3ee" stroke-opacity="0.16"/>
-          <!-- Radar sweep wedge -->
           <path d="M0,0 L56,-50 A76,76 0 0,1 76,0 Z" fill="#22d3ee" fill-opacity="0.16">
             <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" begin="0s" repeatCount="indefinite"/>
           </path>
-          <!-- Stylized Gamepad Silhouette -->
           <g transform="translate(-44, -24)">
             <path d="M18 10h52c10 0 18 8 18 19 0 10-6 18-14 19-6 .8-11-3-15-8H29c-4 5-9 8.8-15 8C6 47 0 39 0 29 0 18 8 10 18 10z" fill="#13162a" stroke="#22d3ee" stroke-width="2"/>
-            <!-- D-pad -->
             <path d="M22 23v12M16 29h12" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
-            <!-- Action buttons -->
             <circle cx="64" cy="24" r="2.8" fill="#f472b6"/>
             <circle cx="71" cy="29" r="2.8" fill="#22d3ee"/>
             <circle cx="64" cy="34" r="2.8" fill="#a78bfa"/>
@@ -324,12 +308,9 @@
       <!-- SLIDE 2: Public Speaking & Comm. (4s - 8s) -->
       <g opacity="0">
         <rect x="482" y="72" width="396" height="218" fill="url(#al_slide2Bg)"/>
-        <!-- Stage Microphone + Equalizer Waves -->
         <g transform="translate(680, 168)">
-          <!-- Soundwave rings -->
           <circle r="66" fill="none" stroke="#f472b6" stroke-opacity="0.2" stroke-width="1.2"/>
           <circle r="44" fill="none" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1.4"/>
-          <!-- Equalizer bars left & right -->
           <g fill="#f472b6" opacity="0.65">
             <rect x="-92" y="-12" width="5" height="24" rx="2.5"/>
             <rect x="-80" y="-26" width="5" height="52" rx="2.5"/>
@@ -340,7 +321,6 @@
             <rect x="75" y="-26" width="5" height="52" rx="2.5"/>
             <rect x="87" y="-12" width="5" height="24" rx="2.5"/>
           </g>
-          <!-- Studio Condenser Mic -->
           <rect x="-14" y="-34" width="28" height="44" rx="14" fill="#181330" stroke="#f472b6" stroke-width="2.2"/>
           <line x1="-10" y1="-20" x2="10" y2="-20" stroke="#a78bfa" stroke-width="1.5" opacity="0.7"/>
           <line x1="-10" y1="-12" x2="10" y2="-12" stroke="#a78bfa" stroke-width="1.5" opacity="0.7"/>
@@ -361,7 +341,6 @@
       <!-- SLIDE 3: Product Architecture (8s - 12s) -->
       <g opacity="0">
         <rect x="482" y="72" width="396" height="218" fill="url(#al_slide3Bg)"/>
-        <!-- System Design Blueprint Graph -->
         <g transform="translate(550, 130)">
           <path d="M 42 42 L 130 16 L 218 42 L 130 74 Z" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-dasharray="4 4"/>
           <line x1="130" y1="16" x2="130" y2="74" stroke="#22d3ee" stroke-width="1.4" opacity="0.6"/>
@@ -386,7 +365,6 @@
       <!-- SLIDE 4: Tech Mentoring (12s - 16s) -->
       <g opacity="0">
         <rect x="482" y="72" width="396" height="218" fill="url(#al_slide4Bg)"/>
-        <!-- Community Constellation Network -->
         <g transform="translate(680, 170)">
           <g stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5">
             <line x1="0" y1="0" x2="-74" y2="-28"/>
@@ -399,7 +377,6 @@
           <circle cx="78" cy="-24" r="11" fill="#1a152e" stroke="#a78bfa" stroke-width="1.6"/>
           <circle cx="-58" cy="32" r="10" fill="#21142b" stroke="#f472b6" stroke-width="1.6"/>
           <circle cx="64" cy="30" r="10" fill="#131e2c" stroke="#22d3ee" stroke-width="1.6"/>
-          <!-- Central Mentor Hub -->
           <circle cx="0" cy="0" r="22" fill="#13182a" stroke="url(#al_aurora)" stroke-width="2.2"/>
           <text x="0" y="4.5" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle" class="al_mono">&lt;/&gt;</text>
         </g>
@@ -445,9 +422,7 @@
 
       
         <g transform="translate(546, 368)">
-          <!-- Track -->
           <circle r="27" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="5.5"/>
-          <!-- Animated Progress Ring (starts at target at t=0 for static renderers, loops cleanly) -->
           <circle r="27" fill="none" stroke="#22d3ee" stroke-width="5.5" stroke-linecap="round"
                   stroke-dasharray="169.65" stroke-dashoffset="10.18" transform="rotate(-90)" filter="url(#al_glow)">
             <animate attributeName="stroke-dashoffset"
@@ -460,9 +435,7 @@
           <text x="0" y="59" fill="#64748b" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">Daily Code</text>
         </g>
         <g transform="translate(680, 368)">
-          <!-- Track -->
           <circle r="27" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="5.5"/>
-          <!-- Animated Progress Ring (starts at target at t=0 for static renderers, loops cleanly) -->
           <circle r="27" fill="none" stroke="#a78bfa" stroke-width="5.5" stroke-linecap="round"
                   stroke-dasharray="169.65" stroke-dashoffset="20.36" transform="rotate(-90)" filter="url(#al_glow)">
             <animate attributeName="stroke-dashoffset"
@@ -475,9 +448,7 @@
           <text x="0" y="59" fill="#64748b" font-size="9.5" font-weight="600" text-anchor="middle" class="al_mono">Releases</text>
         </g>
         <g transform="translate(814, 368)">
-          <!-- Track -->
           <circle r="27" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="5.5"/>
-          <!-- Animated Progress Ring (starts at target at t=0 for static renderers, loops cleanly) -->
           <circle r="27" fill="none" stroke="#f472b6" stroke-width="5.5" stroke-linecap="round"
                   stroke-dasharray="169.65" stroke-dashoffset="15.27" transform="rotate(-90)" filter="url(#al_glow)">
             <animate attributeName="stroke-dashoffset"
