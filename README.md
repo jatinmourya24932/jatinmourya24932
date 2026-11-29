@@ -44,14 +44,12 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com">
-    <img src="./connect.svg?v=5" width="100%" alt="Connect with Jatin Mourya" />
-  </a>
+  <img src="./connect.svg?v=6" width="100%" alt="Connect with Jatin Mourya" />
 </p>
 
 <p align="center">
-  <a href="https://campusinit.com"><strong>Nonentity Studio</strong></a> &nbsp;·&nbsp;
+  <a href="https://nonentity.campusinit.com"><strong>Nonentity Studio</strong></a> &nbsp;·&nbsp;
   <a href="https://campusinit.com"><strong>Campusinit SaaS</strong></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jatinmourya24932/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:jatinmourya24932@gmail.com"><strong>Email</strong></a>
 </p>
