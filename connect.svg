@@ -162,6 +162,7 @@
     <!-- Outer positioning group with NO CSS class/animation; explicit y=0, 76, 152, 228 inside -->
     <g transform="translate(480, 125)">
       
+      <a href="https://nonentity.campusinit.com" target="_blank">
       <g class="cn_cardIn1">
         <rect x="0" y="0" width="392" height="60" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <rect x="0" y="0" width="392" height="60" rx="13" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.65">
@@ -180,7 +181,7 @@
 
         <!-- Label & Subtitle -->
         <text x="61" y="27" fill="#f8fafc" font-size="14.5" font-weight="700">Nonentity Studio</text>
-        <text x="61" y="44.5" fill="#94a3b8" font-size="10" class="cn_mono">campusinit.com · Co-Founder &amp; Product Lead</text>
+        <text x="61" y="44.5" fill="#94a3b8" font-size="10" class="cn_mono">nonentity.campusinit.com · Co-Founder</text>
 
         <!-- Nudging Arrow Badge -->
         <g transform="translate(352, 17)">
@@ -191,7 +192,9 @@
           </g>
         </g>
       </g>
+      </a>
     
+      <a href="https://campusinit.com" target="_blank">
       <g class="cn_cardIn2">
         <rect x="0" y="76" width="392" height="60" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <rect x="0" y="76" width="392" height="60" rx="13" fill="none" stroke="#a78bfa" stroke-width="1.2" stroke-opacity="0.14">
@@ -217,7 +220,9 @@
           </g>
         </g>
       </g>
+      </a>
     
+      <a href="https://www.linkedin.com/in/jatinmourya24932/" target="_blank">
       <g class="cn_cardIn3">
         <rect x="0" y="152" width="392" height="60" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <rect x="0" y="152" width="392" height="60" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.14">
@@ -232,7 +237,7 @@
 
         <!-- Label & Subtitle -->
         <text x="61" y="179" fill="#f8fafc" font-size="14.5" font-weight="700">LinkedIn</text>
-        <text x="61" y="196.5" fill="#94a3b8" font-size="10" class="cn_mono">linkedin.com · Product, AI &amp; Partnerships</text>
+        <text x="61" y="196.5" fill="#94a3b8" font-size="10" class="cn_mono">linkedin.com/in/jatinmourya24932</text>
 
         <!-- Nudging Arrow Badge -->
         <g transform="translate(352, 169)">
@@ -243,7 +248,9 @@
           </g>
         </g>
       </g>
+      </a>
     
+      <a href="mailto:jatinmourya24932@gmail.com" target="_blank">
       <g class="cn_cardIn4">
         <rect x="0" y="228" width="392" height="60" rx="13" fill="url(#cn_glassFill)" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
         <rect x="0" y="228" width="392" height="60" rx="13" fill="none" stroke="#f472b6" stroke-width="1.2" stroke-opacity="0.14">
@@ -269,6 +276,7 @@
           </g>
         </g>
       </g>
+      </a>
     
     </g>
   </g>
