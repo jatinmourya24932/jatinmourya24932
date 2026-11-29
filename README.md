@@ -1,24 +1,24 @@
 <p align="center">
   <a href="https://campusinit.com">
-    <img src="./hero.svg?v=3" width="100%" alt="Jatin Mourya — Co-Founder &amp; Product Lead at Nonentity" />
+    <img src="./hero.svg?v=4" width="100%" alt="Jatin Mourya — Co-Founder &amp; Product Lead at Nonentity" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://campusinit.com">
-    <img src="./about-life.svg?v=3" width="100%" alt="Systems Jatin Architects &amp; Off-Screen Life" />
+    <img src="./about-life.svg?v=4" width="100%" alt="Systems Jatin Architects &amp; Off-Screen Life" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com">
-    <img src="./stack.svg?v=3" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
+    <img src="./stack.svg?v=4" width="100%" alt="Tech Universe — Orbital Stack &amp; Capabilities" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com">
-    <img src="./id-dashboard.svg?v=3" width="100%" alt="Founder ID Badge &amp; Live Telemetry Dashboard" />
+    <img src="./id-dashboard.svg?v=4" width="100%" alt="Founder ID Badge &amp; Live Telemetry Dashboard" />
   </a>
 </p>
 
@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://linkedin.com">
-    <img src="./connect.svg?v=3" width="100%" alt="Connect with Jatin Mourya" />
+    <img src="./connect.svg?v=4" width="100%" alt="Connect with Jatin Mourya" />
   </a>
 </p>
 
